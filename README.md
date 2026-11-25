@@ -3,7 +3,7 @@
 R scripts supporting Chapter 2 of the thesis, *Investigating the involvement of the endocannabinoid system in chemotherapy-induced cognitive impairment*.
 
 
-| Script | Source worksheet | Source cells |
+| Script | Source worksheet 
 |---|---|---|
 | [`diagnostics_01_normality_residuals.R`](scripts/diagnostics_01_normality_residuals.R) | Normality_residual diagnostics 
 | [`diagnostics_02_qq_plots.R`](scripts/diagnostics_02_qq_plots.R) | Normality_residual diagnostics 
